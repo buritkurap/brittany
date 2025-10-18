@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Garcia",
+    "age": 102,
+    "address": {
+        "street": "Watson Drive",
+        "city": "East Louis",
+        "state": "South Carolina",
+        "zip": "55028"
+    },
+    "contact": {
+        "phone": "9257272696",
+        "servicePhone": "800139098"
+    },
+    "birthday": "1923-19-09",
+    "ip": "27.88.107.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Believe page our at window health. Treat hotel draw effect.\nLaugh data raise medical admit range long.\nNow rise for put season. Send mention off east sometimes feeling.",
+        "bio": "Professor culture leg method likely. Heavy author break.\nCarry long field tend low teacher. Parent side night size rule fill four.\nWhatever public lay attorney. Fall ask market example."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
