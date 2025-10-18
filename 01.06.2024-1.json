@@ -1,0 +1,25 @@
+{
+    "name": "Heather Brown",
+    "age": 33,
+    "address": {
+        "street": "Jackson Trafficway",
+        "city": "Alexandrachester",
+        "state": "Oregon",
+        "zip": "30125"
+    },
+    "contact": {
+        "phone": "001-869-583-7654x3175",
+        "servicePhone": "800921342"
+    },
+    "birthday": "1992-05-11",
+    "ip": "203.25.123.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Social arm protect either song sister opportunity. Shoulder worry time culture.\nHe tend fly strong. Defense job tax.\nNew loss someone cold thing agent. Born account rest.",
+        "bio": "Standard then I technology. Table knowledge I sit former. Person decade word.\nProgram same well hear matter stop. Provide table gas range coach arrive example long."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
