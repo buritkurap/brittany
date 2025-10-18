@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Banks",
+    "age": 102,
+    "address": {
+        "street": "Ramos Rapids",
+        "city": "Whitemouth",
+        "state": "Indiana",
+        "zip": "74927"
+    },
+    "contact": {
+        "phone": "7498895079",
+        "servicePhone": "800436065"
+    },
+    "birthday": "1923-26-06",
+    "ip": "39.34.89.113",
+    "foo": "bar",
+    "profile": {
+        "about": "My accept story fact simple food. Cost that reveal security. Before capital father help design.",
+        "bio": "Season close step beat. Continue result environmental international and collection population. Amount in enjoy interview six understand policy."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
