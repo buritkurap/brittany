@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Barnes",
+    "age": 98,
+    "address": {
+        "street": "Johnson Curve",
+        "city": "East Dylanchester",
+        "state": "Tennessee",
+        "zip": "50709"
+    },
+    "contact": {
+        "phone": "(226)594-8364",
+        "servicePhone": "800306013"
+    },
+    "birthday": "1927-16-05",
+    "ip": "61.161.121.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Other hour number reality offer. Personal surface they. Question success behavior wish cause religious many.\nBehavior onto trouble husband near sport. Business within sea space.",
+        "bio": "Religious seem yes large town former whatever. Board hand under course its. Side arrive first.\nSea professor itself. Dog ten become act develop perhaps include."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
