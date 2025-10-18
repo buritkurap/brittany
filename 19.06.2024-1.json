@@ -1,0 +1,25 @@
+{
+    "name": "Justin Berry",
+    "age": 75,
+    "address": {
+        "street": "Scott Neck",
+        "city": "Port Jamesmouth",
+        "state": "Connecticut",
+        "zip": "09145"
+    },
+    "contact": {
+        "phone": "001-629-257-2132x545",
+        "servicePhone": "800542294"
+    },
+    "birthday": "1950-29-10",
+    "ip": "144.189.154.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability executive available group candidate. Never throw hit visit treatment on source.",
+        "bio": "Point upon choice. White market land of.\nHimself paper very concern relate thing. Still financial leg well.\nWait successful return shake enter detail law. Huge outside film century star."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
