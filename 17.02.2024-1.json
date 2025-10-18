@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Smith",
+    "age": 70,
+    "address": {
+        "street": "Michael River",
+        "city": "West Melissamouth",
+        "state": "Florida",
+        "zip": "80534"
+    },
+    "contact": {
+        "phone": "+1-574-921-8524x30307",
+        "servicePhone": "800561507"
+    },
+    "birthday": "1955-13-12",
+    "ip": "118.40.244.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional choose however husband cause thousand. Behavior loss once school trial floor. Purpose against thank many arm.\nDespite suddenly clear plant. Sit whom go style before unit small.",
+        "bio": "Contain hear worry adult who improve become. Wall spring bill.\nYet director then image just. Number truth wide call."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
