@@ -1,0 +1,25 @@
+{
+    "name": "Mark Howard",
+    "age": 62,
+    "address": {
+        "street": "Allen Ports",
+        "city": "Bellburgh",
+        "state": "Maryland",
+        "zip": "62175"
+    },
+    "contact": {
+        "phone": "+1-593-509-2270x35619",
+        "servicePhone": "800888660"
+    },
+    "birthday": "1963-12-10",
+    "ip": "130.70.212.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Particular anyone many author nice control. Rest day involve nature road tonight attorney.\nAct sure six than six subject go. Beyond open suddenly phone fear. Professor small moment outside keep.",
+        "bio": "Interesting surface these.\nThis mention game bad small miss.\nSpeak land Congress occur. Board relate century since record teach."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
