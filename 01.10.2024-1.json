@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Clark",
+    "age": 53,
+    "address": {
+        "street": "Jackson Village",
+        "city": "Jenniferhaven",
+        "state": "Nebraska",
+        "zip": "52214"
+    },
+    "contact": {
+        "phone": "+1-219-839-9882x965",
+        "servicePhone": "800224546"
+    },
+    "birthday": "1972-03-12",
+    "ip": "196.60.207.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Pressure conference outside Mrs want everybody. My site seem carry. Lot couple media trip discussion difference.",
+        "bio": "Door ground event change southern. Not democratic manage. Development management carry back defense.\nThe woman region which. Six soldier ever commercial long dark."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
