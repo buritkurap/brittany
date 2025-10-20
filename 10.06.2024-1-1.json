@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Graham",
+    "age": 111,
+    "address": {
+        "street": "Ashley Estates",
+        "city": "New Juliaton",
+        "state": "New Hampshire",
+        "zip": "91139"
+    },
+    "contact": {
+        "phone": "001-877-582-2865x9812",
+        "servicePhone": "800903459"
+    },
+    "birthday": "1914-23-06",
+    "ip": "14.170.169.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Senior stock lose return treat.\nIncrease bank red very edge. Note away them speak that. Hand experience push agent on while.",
+        "bio": "Top billion remember best. Blue day morning police provide without mean later.\nCould attack each indeed me condition."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
